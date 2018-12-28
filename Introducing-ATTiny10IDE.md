@@ -8,5 +8,13 @@ The idea behind ATTiny10IDE is to create an easy way to write code for the more 
  + **MP3-based Sound Playback** ([The Useless Machine and the Sonic Grenade](https://sites.google.com/site/wayneholder/the-useless-machine-and-the-sonic-grenade))
  + **Analog to Digital Signal Processing** ([Bell 202, 1200 baud Demodulator](https://sites.google.com/site/wayneholder/attiny-4-5-9-10-assembly-ide-and-programmer/bell-202-1200-baud-demodulator-in-an-attiny10))
 
-**Wayne Holder** _(Developer of ATTiny10IDE)_
+Of course, these ideas are just the tip of the iceberg for what's possible using these inexpensive little powerhouses.  And, as this project continues the goal is to make developing code these micros even easier and by also building up a library of additional example projects that you can download and customize just by changing a few parameters in the code.
 
+If you have any ideas, or suggestions for ATTiny10IDE, please post them here and, when time permits, I'll try to respond to your suggestions and see which can be implement in future releases.  As a starter, here are some ideas that are currently in development, or being considered for addition to ATTiny10IDE:
+
+ + Allowing [MarkDown](https://markdown-it.github.io)-style comments (with encoded images) to be embedded in source code comments to provide richer, easier to read documentation.
+ + Support for Additional ATTiny processors.
+ + Additional Code Libraries that are specially tuned for use with ATTiny series micros.
+ + Hardware-based debugging [using the debugWire Interface](https://sites.google.com/site/wayneholder/debugwire) that's supported on ATTiny micros. 
+
+**Wayne Holder** _(Developer of ATTiny10IDE)_
